@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5eee6;
+    color: #49382d;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 35px;
+    letter-spacing: 3px;
+    color: #795548;
+}
+
+.subtitle {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.form-box, .table-box {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #795548;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 6px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+button {
+    margin-top: 18px;
+    padding: 12px 20px;
+    background: #795548;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5d4037;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #795548;
+    color: white;
+}
+
+.edit, .delete, .cancel {
+    display: inline-block;
+    padding: 7px 10px;
+    text-decoration: none;
+    color: white;
+    border-radius: 4px;
+    margin: 2px;
+}
+
+.edit {
+    background: #78966b;
+}
+
+.delete {
+    background: #bd6258;
+}
+
+.cancel {
+    background: #999;
+}
+
+.message {
+    background: #e7f3e4;
+    color: #355b32;
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.note {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.activity-list {
+    padding-left: 22px;
+    line-height: 1.8;
+}
+
+@media (max-width: 650px) {
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .form-box, .table-box {
+        padding: 17px;
+    }
+}
